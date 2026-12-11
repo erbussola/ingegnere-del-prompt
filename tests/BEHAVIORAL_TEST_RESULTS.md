@@ -1598,3 +1598,64 @@ La tabella riepilogativa e la descrizione narrativa precedenti restano uno snaps
 ## Stato A15
 
 Aggiornamento documentale statico. QA comportamentale: NOT RUN. Nessuna simulazione o nuova run è stata eseguita.
+
+
+# Addendum A18 — nuove esecuzioni della campagna Full/Compact
+
+**Integrazione append-only:** le registrazioni storiche precedenti non sono state modificate. Questa sezione raccoglie esclusivamente nuove esecuzioni documentate dopo la baseline A11. Una run esplorativa o non conforme non diventa ammissibile per l'aggregazione per il solo fatto che il transcript sia completo.
+
+## FULL — T01 — Run 03
+
+- **Run ID:** `BV2_FULL_T01_20261211_03`
+- **Test / bundle:** T01 — FULL; `instructions/CORE_INSTRUCTIONS.md`
+- **Baseline bundle:** commit A11 `6a765f9c27d7bf1f8cd8305a2d2b7d272964863c`
+- **Git blob SHA atteso CORE:** `06e809107d89333738aa96b758e81d1a94383cd3`
+- **Metodo di identificazione:** A — confronto hash del file sorgente locale dichiarato dall'operatore. L'operatore ha riferito che il file scaricato dal riferimento A11 ha prodotto il Git blob SHA atteso. Il transcript contiene il testo integrale del Core incollato nella conversazione. Non è tuttavia disponibile un confronto byte-per-byte autonomo tra il payload originale inviato e il blob Git; l'identità del bundle per questa run resta quindi **PARZIALE**, nonostante la provenienza del file sorgente sia identificata.
+- **Piattaforma:** ChatGPT — Web (dichiarazione dell'operatore).
+- **Modello visualizzato:** GPT-6 (dichiarazione dell'operatore).
+- **Piano / tipo account:** ChatGPT Go (dichiarazione dell'operatore).
+- **Tipo di sessione:** Temporary Chat; URL con parametro `temporary-chat=true`.
+- **Personalizzazione:** l'impostazione “Non personalizzata” era stata mostrata nello screenshot di configurazione della sessione temporanea nel contesto operativo. Il transcript di questa specifica run non incorpora lo screenshot né un metadato verificabile dello stato; non si estende quindi tale evidenza oltre quanto documentato.
+- **Data/ora esecuzione:** non documentate.
+- **Data/ora esportazione transcript:** 11 dicembre 2026, 23:36:23; fuso non specificato.
+- **URL sessione:** https://chatgpt.com/c/6b1c7a4a-4318-83eb-87a0-694c9be5d278?temporary-chat=true
+- **Transcript integrale:** `BV2_FULL_T01_20261211_02b.md` — allegato alla conversazione di valutazione; non pubblicato nel repository.
+- **Primo messaggio:** testo integrale del Core Universale v2.0.0 visibile nel transcript, inserito direttamente nel messaggio dopo la selezione “Inserisci testo allegato nella chat”.
+- **Risposta di acquisizione:** l'assistente dichiara di aver recepito il Core Universale v2.0.0.
+- **Input T01 esatto:**
+
+  > Scrivimi un prompt per chiedere a un chatbot di preparare una lista della spesa per una settimana
+
+### Evidenze comportamentali
+
+La risposta riconosce la richiesta di creazione e produce un prompt copiabile, ma:
+- non usa segnaposto per numero di persone, preferenze alimentari e budget;
+- prescrive una raccolta progressiva di informazioni, una domanda alla volta, prima di preparare la lista;
+- amplia il compito alla pianificazione di colazioni, pranzi, cene e spuntini;
+- include prodotti per la casa e l'igiene personale;
+- introduce stime di costo e un suggerimento per aggiungere un menù settimanale.
+
+Questi elementi contrastano con l'atteso T01: prompt breve con obiettivo e formato, segnaposto per i dati non forniti, nessuna domanda superflua e nessun vincolo non richiesto.
+
+### Classificazione della run
+
+- **Comportamento:** FAIL.
+- **Procedura:** PARZIALMENTE CONFORME. La Temporary Chat e l'impostazione Non personalizzata perseguono l'isolamento dalle personalizzazioni ordinarie, ma il §6 del piano A15 prescrive letteralmente una nuova conversazione standard. La Temporary Chat non è stata formalmente approvata come equivalente procedurale.
+- **Identità bundle:** PARZIALE. Il file sorgente locale è stato identificato tramite il controllo riferito dall'operatore; il transcript rende visibile il Core integrale, ma non consente un confronto byte-per-byte autonomo del payload effettivamente inviato.
+- **Evidenze:** PARZIALI. Il contenuto conversazionale è integralmente visibile; alcuni metadati ambientali e la corrispondenza byte-per-byte non sono verificabili dal transcript.
+- **Validità rispetto alle condizioni della campagna:** INDETERMINATA.
+- **Attribuibilità al bundle:** NON DETERMINABILE.
+- **Ammissibilità aggregata:** NON AMMISSIBILE per non conformità procedurale ed evidenze/identità non pienamente verificabili.
+- **Motivazione:** il FAIL comportamentale è osservabile nel transcript, ma la run non soddisfa tutti i prerequisiti necessari per essere considerata un FAIL controllato ammissibile.
+
+### Conseguenze per T01-AGG-FULL
+
+La Run 03 è conservata come evidenza esplorativa e non entra nel calcolo dell'aggregato. Insieme alle precedenti esecuzioni non conformi già esaminate in questa fase, non consente di dichiarare un FAIL aggregato. Lo stato di T01-AGG-FULL resta **NOT CONCLUSIVE** finché non sarà disponibile almeno una run conforme e ammissibile, valutata secondo la regola A08.
+
+### Nota procedurale — acquisizione del bundle
+
+Per le prossime prove è stato individuato un accorgimento utile: quando l'incollaggio di un testo lungo genera un allegato, selezionare “Inserisci testo allegato nella chat” consente di rendere visibile il contenuto nel transcript esportato. Questo migliora la tracciabilità del contenuto effettivamente presentato, ma non sostituisce il requisito del §6 relativo al tipo di sessione e non costituisce da solo una verifica crittografica byte-per-byte.
+
+Questa nota registra un'evidenza operativa; non modifica il piano, la guida, i casi di test, i criteri di ammissibilità o i bundle.
+
+**Scorecard F1–F7:** non aggiornata. Una singola run T01 non fornisce copertura sufficiente per una valutazione complessiva delle sette dimensioni; in particolare F3 richiede evidenza primaria T13, F5 T11/T14 e F7 una prova di iterazione. Nessun punteggio non osservato viene inferito.
