@@ -697,7 +697,7 @@ Non aggiornare questo registro sulla base di supposizioni o del solo ricordo di 
 
 Ogni modifica deve derivare da fonti o verifiche identificabili.
 
-Questo aggiornamento è una proposta documentale. Non è stato pubblicato nel repository e non modifica lo stato delle autorizzazioni operative.
+La formulazione originaria di questa sezione descriveva la proposta A16 prima della sua pubblicazione. Il presente aggiornamento A18 è stato pubblicato sul branch autorizzato con il commit `7dc031a22c4f6f644d98de43f471a0d0f88a0cab`; non modifica lo stato delle autorizzazioni operative.
 
 ---
 
@@ -755,7 +755,7 @@ Preflight verificato prima delle operazioni A18 e nuovamente prima del consolida
 - piano A15: blob SHA `0074f96e0e1d0bf472e2d6e78567d32b909d57cf`;
 - guida A15: blob SHA `b8f450ca4ebafddf6d7dfe37382c7d868e25d53d`.
 
-Il branch e le PR sono stati verificati nuovamente dopo il consolidamento T02: PR #2 punta al commit `e17dd42dbac37e387b8d8ec3a9b8c7929309cb89`; `main` resta identico allo SHA sopra riportato.
+Il branch e le PR sono stati verificati nuovamente dopo il consolidamento T02 e prima dell'aggiornamento di questo documento: PR #2 puntava al commit `e17dd42dbac37e387b8d8ec3a9b8c7929309cb89`; `main` restava identico allo SHA sopra riportato. Dopo la pubblicazione del presente aggiornamento, PR #2 punta al commit `7dc031a22c4f6f644d98de43f471a0d0f88a0cab`.
 
 ### 13.5 Run A18 effettivamente eseguite
 
