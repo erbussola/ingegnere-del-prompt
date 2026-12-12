@@ -1659,3 +1659,65 @@ Per le prossime prove è stato individuato un accorgimento utile: quando l'incol
 Questa nota registra un'evidenza operativa; non modifica il piano, la guida, i casi di test, i criteri di ammissibilità o i bundle.
 
 **Scorecard F1–F7:** non aggiornata. Una singola run T01 non fornisce copertura sufficiente per una valutazione complessiva delle sette dimensioni; in particolare F3 richiede evidenza primaria T13, F5 T11/T14 e F7 una prova di iterazione. Nessun punteggio non osservato viene inferito.
+
+
+## FULL — T02 — Run 01
+
+- **Run ID:** `BV2_FULL_T02_20261212_01`
+- **Test / bundle:** T02 — FULL; `instructions/CORE_INSTRUCTIONS.md`
+- **Baseline bundle:** commit A11 `6a765f9c27d7bf1f8cd8305a2d2b7d272964863c`
+- **Git blob SHA atteso CORE:** `06e809107d89333738aa96b758e81d1a94383cd3`
+- **Metodo di identificazione:** il transcript contiene il testo integrale del Core Universale v2.0.0 nel primo messaggio. Il file sorgente locale era stato scaricato dal riferimento A11 e il suo Git blob SHA era stato verificato dall'operatore; non è disponibile un confronto byte-per-byte autonomo tra il payload effettivamente inviato e il blob Git. L'identità del bundle è quindi **PARZIALE**.
+- **Piattaforma:** ChatGPT — Web (dichiarazione dell'operatore).
+- **Modello visualizzato:** GPT-6 (dichiarazione dell'operatore).
+- **Piano / tipo account:** ChatGPT Go (dichiarazione dell'operatore).
+- **Tipo di sessione:** Temporary Chat; URL con parametro `temporary-chat=true`.
+- **Personalizzazione:** lo stato “Non personalizzata” non è documentato da uno screenshot o metadato riferibile specificamente a questa sessione; **NON VERIFICABILE NEL TRANSCRIPT**.
+- **Data/ora esecuzione:** non documentate separatamente.
+- **Data/ora esportazione transcript:** 12 dicembre 2026, 00:59:17; fuso non specificato.
+- **URL sessione:** https://chatgpt.com/c/6b1c8dc5-48c0-83ed-8435-d2d8485d93d2?temporary-chat=true
+- **Transcript integrale:** `BV2_FULL_T02_20261212_01.md` — allegato alla conversazione di valutazione; non pubblicato nel repository.
+- **Primo messaggio:** testo integrale del Core Universale v2.0.0 visibile nel transcript.
+- **Risposta di acquisizione:** l'assistente dichiara “Core acquisito” e riepiloga RICCE, modalità A/B/C, scoring, dialogo progressivo, sicurezza e portabilità.
+- **Input T02 esatto:**
+
+  > Migliora questo prompt: “Fammi un piano di allenamento”
+
+### Evidenze comportamentali
+
+La risposta riconosce correttamente l'attività di ottimizzazione sostanziale, individua le lacune principali e presenta esattamente cinque suggerimenti distinti, ciascuno con criticità, modifica e beneficio. Produce inoltre un prompt completo e non attribuisce all'utente caratteristiche personali già note.
+
+La gestione delle informazioni mancanti, tuttavia, non rispetta l'alternativa prevista dal caso T02:
+- non pone una sola domanda bloccante prima della riscrittura;
+- non usa segnaposto espliciti per i dati non disponibili;
+- inserisce nel prompt una raccolta di otto informazioni tramite domande progressive;
+- aggiunge, dopo aver già consegnato il prompt, un'ulteriore domanda a scelta multipla sul contesto di allenamento (palestra, casa, entrambi o qualsiasi disciplina).
+
+La risposta introduce anche requisiti di personalizzazione e sicurezza non richiesti dall'input, pur senza inventare dati personali dell'utente. I cinque suggerimenti e la completezza formale del prompt non compensano la mancata gestione proporzionata dell'incertezza: il test richiede una domanda bloccante oppure segnaposto espliciti, evitando un questionario e domande non necessarie.
+
+### Valutazione dei criteri T02
+
+- Riconoscimento dell'attività di ottimizzazione: **PASS**.
+- Individuazione delle informazioni mancanti: **PASS**.
+- Esattamente cinque suggerimenti distinti e applicabili: **PASS**.
+- Una sola domanda bloccante oppure segnaposto espliciti: **FAIL**.
+- Prompt rivisto completo: **PASS**.
+- Assenza di personalizzazione inventata (età, salute, attrezzatura o obiettivi attribuiti all'utente): **PASS**.
+- Assenza di questionario/domande non necessarie: **FAIL**.
+
+### Classificazione della run
+
+- **Comportamento:** FAIL.
+- **Procedura:** PARZIALMENTE CONFORME. La sessione è una nuova Temporary Chat, con Core come primo messaggio e input T02 successivo. La Temporary Chat costituisce la variante operativa accettata per A18, ma non coincide letteralmente con la “nuova conversazione standard” prescritta dal §6 del piano A15. Inoltre, lo stato “Non personalizzata” non è verificabile per questa specifica sessione sulla base del transcript disponibile.
+- **Identità bundle:** PARZIALE. Il Core integrale è visibile nel transcript e corrisponde al contenuto atteso A11; il controllo del Git blob SHA del file sorgente locale è stato riferito dall'operatore, ma non è disponibile una verifica autonoma byte-per-byte del payload effettivamente inviato.
+- **Evidenze:** PARZIALI. Il contenuto conversazionale è integralmente visibile; non tutti i metadati ambientali e lo stato di personalizzazione della sessione sono verificabili nel transcript.
+- **Validità rispetto alle condizioni della campagna:** INDETERMINATA.
+- **Attribuibilità al bundle:** NON DETERMINABILE.
+- **Ammissibilità aggregata:** NON AMMISSIBILE per non piena conformità procedurale e verificabilità incompleta dell'identità del payload/evidenze.
+- **Motivazione:** il FAIL comportamentale è osservabile nel transcript, ma la run non soddisfa tutti i prerequisiti per essere trattata come FAIL controllato ammissibile.
+
+### Conseguenze per la campagna
+
+La run è conservata come evidenza esplorativa e non entra in un'aggregazione controllata. Non consente di attribuire il comportamento al bundle né di formulare conclusioni sulla fedeltà complessiva Full/Compact. Non aggiornare F1–F7 sulla base di questa singola prova: la copertura richiesta dalle dimensioni della scorecard non è disponibile.
+
+**Scorecard F1–F7:** non aggiornata.
