@@ -1,9 +1,9 @@
 # PROJECT CONTINUITY — Ingegnere del Prompt
 
-**Aggiornato al:** 16 novembre 2026  
+**Aggiornato al:** 12 dicembre 2026  
 **Repository:** erbussola/ingegnere-del-prompt  
 **Branch:** architecture/universal-core-v2  
-**Commit di riferimento pre-creazione:** fb862b2e430263f0a6f8dfff3e193b8b750ab64b
+**Commit di riferimento prima dell'aggiornamento:** e17dd42dbac37e387b8d8ec3a9b8c7929309cb89
 
 > Fotografia documentale delle evidenze disponibili alla data indicata. Lo stato GitHub può cambiare successivamente: questo documento non sostituisce una verifica in tempo reale. Lo SHA del commit che introduce questo file è riportato nei metadati Git e nel rapporto operativo. Non è possibile incorporare nel file il proprio SHA finale senza generare un ulteriore commit e rendere nuovamente obsoleto il riferimento.
 
@@ -184,6 +184,9 @@ Per le 18 prove Compact aggiuntive viene riutilizzato il modello generico A08; s
 | A13 | Preparazione del protocollo QA Full/Compact. Inventari e protocollo ricostruiti; campagna non pronta per criticità documentali H1–H8. Sola lettura. |
 | A14 | Definizione della specifica canonica Full/Compact. Rapporto conclusivo positivo e specifica approvata dall'utente. Sola lettura. |
 | A15 | Allineamento dei quattro documenti QA alla specifica A14. Completato secondo il rapporto operativo; quattro file modificati, nessun test comportamentale. |
+| A16-R2 | Preparazione e verifica di una proposta incrementale per `PROJECT_CONTINUITY.md`, in sola lettura. Candidate di 31.330 byte / 695 righe; diff 540 aggiunte e 105 rimozioni. Verifiche temporanee superate; nessuna modifica al repository in questa fase. |
+| A17 | Pubblicazione autorizzata del solo `PROJECT_CONTINUITY.md`. Commit `e1f355e473966ddd1233e6b009ba8018eb3630bc9`; nessun'altra modifica autorizzata in quel commit. |
+| A18 | Campagna QA comportamentale Full/Compact autorizzata. Preflight eseguito; variante operativa Temporary Chat – Non personalizzata accettata dall'utente, con classificazione procedurale PARZIALMENTE CONFORME rispetto al §6 A15. Al 12 dicembre 2026 sono state documentate tre run esplorative Full T01 e una Full T02; nessuna è ammissibile per l'aggregazione controllata. Campagna non completata. Ultimo consolidamento: commit `e17dd42dbac37e387b8d8ec3a9b8c7929309cb89`.
 
 Il completamento di un'implementazione documentale, il superamento di un audit statico e la definizione di un protocollo non equivalgono a validazione comportamentale o autorizzazione al rilascio.
 
@@ -537,7 +540,7 @@ Riferimenti GitHub verificati direttamente durante la revisione A16:
 
 - Repository: `erbussola/ingegnere-del-prompt`
 - Branch operativo: `architecture/universal-core-v2`
-- HEAD del branch, coincidente con la HEAD PR #2: `7540d501b7a0469c39bb1b2e4927dca57a7c3ac9`
+- HEAD del branch, coincidente con la HEAD PR #2 alla verifica del 12 dicembre 2026: `e17dd42dbac37e387b8d8ec3a9b8c7929309cb89`
 - `main`: `e58706a73be2ad2da438a3216093d9eaedda8271`
 
 Secondo il rapporto operativo A15, il branch presenta sette commit ahead e zero behind rispetto alla baseline A11.
@@ -549,7 +552,7 @@ Il valore di `main` coincide con il riferimento verificato nella revisione A16.
 **PR #1**
 
 - URL: https://github.com/erbussola/ingegnere-del-prompt/pull/1
-- Stato verificato direttamente in A16: OPEN, NOT MERGED.
+- Stato verificato direttamente il 12 dicembre 2026: OPEN, NOT MERGED.
 - Branch: `docs/completamento-v2`.
 - HEAD verificata: `71a1485aec43a8e07e87817da183b4b46ed5d47f`.
 - Base: `main`.
@@ -557,9 +560,9 @@ Il valore di `main` coincide con il riferimento verificato nella revisione A16.
 **PR #2**
 
 - URL: https://github.com/erbussola/ingegnere-del-prompt/pull/2
-- Stato verificato direttamente in A16: OPEN · DRAFT · NOT MERGED.
+- Stato verificato direttamente il 12 dicembre 2026: OPEN · DRAFT · NOT MERGED.
 - Branch: `architecture/universal-core-v2`.
-- HEAD verificata: `7540d501b7a0469c39bb1b2e4927dca57a7c3ac9`.
+- HEAD verificata: `e17dd42dbac37e387b8d8ec3a9b8c7929309cb89`.
 - Base: `main`.
 
 Le verifiche dirette A16 confermano i riferimenti dichiarati nel rapporto A15.
@@ -645,13 +648,16 @@ Prima di ogni nuova fase operativa verificare direttamente repository, branch, H
 | A13 — preparazione QA Full/Compact | COMPLETATA — campagna non pronta in quella fase |
 | A14 — specifica canonica QA | COMPLETATA E APPROVATA |
 | A15 — allineamento documentale | COMPLETATO secondo rapporto operativo |
+| A16-R2 — proposta di aggiornamento continuità | COMPLETATA e verificata in ambiente temporaneo; nessuna modifica repository |
+| A17 — pubblicazione PROJECT_CONTINUITY.md | COMPLETATA; commit `e1f355e473966ddd1233e6b009ba8018eb3630bc` |
+| A18 — campagna comportamentale | IN CORSO; 4 run esplorative Full registrate (T01 ×3, T02 ×1), nessuna ammissibile all'aggregazione |
 | Audit indipendente dei diff A15 | NON ANCORA DOCUMENTATO COME COMPLETATO |
-| QA comportamentale Full sulla baseline A15 | NOT RUN |
-| QA comportamentale Compact sulla baseline A15 | NOT RUN |
-| Comparabilità comportamentale Full/Compact | NON VERIFICATA |
+| QA comportamentale Full sulla baseline A15 | IN CORSO: T01 Run 01–03 e T02 Run 01 eseguite come run esplorative; 35 casi Full non ancora eseguiti |
+| QA comportamentale Compact sulla baseline A15 | NOT RUN: 27 casi non eseguiti |
+| Comparabilità comportamentale Full/Compact | NON VERIFICATA: 27 coppie non confrontate |
 | Fedeltà diretta al GPT originale | NOT VERIFIED |
-| Autorizzazione campagna QA Full | NON CONCESSA |
-| Autorizzazione campagna QA Compact | NON CONCESSA |
+| Autorizzazione campagna QA Full | CONCESSA nell'ambito del mandato A18; esecuzione parziale |
+| Autorizzazione campagna QA Compact | CONCESSA nell'ambito del mandato A18; non ancora eseguita |
 | PR #1 | OPEN · NOT MERGED |
 | PR #2 | OPEN · DRAFT · NOT MERGED |
 | Merge | NON AUTORIZZATO |
@@ -659,18 +665,17 @@ Prima di ogni nuova fase operativa verificare direttamente repository, branch, H
 
 ### 11.1 Prossimi passaggi
 
-Il percorso decisionale proposto è:
+Il percorso decisionale operativo aggiornato è:
 
-1. verifica indipendente dei quattro diff A15;
-2. verifica della coerenza tra piano, guida, registro e scorecard;
-3. eventuale aggiornamento successivo di questo documento sulla base del rapporto di audit;
-4. decisione esplicita sull'autorizzazione della campagna QA Full/Compact;
-5. definizione dei prerequisiti ambientali effettivi;
-6. eventuale esecuzione delle campagne con un mandato separato;
-7. analisi delle evidenze e dei risultati;
-8. valutazione separata dell'eventuale rilascio.
+1. proseguire la campagna A18 dai casi Full non ancora eseguiti, preservando per ogni prova transcript e metadati;
+2. eseguire successivamente i 27 casi Compact e le 27 comparazioni, rispettando le condizioni A14/A15 e la variante operativa approvata;
+3. trattare le run T01 e T02 già registrate come esplorative/non ammissibili, senza attribuirne gli esiti al bundle;
+4. applicare le regole deterministiche di aggregazione T01 soltanto quando esistano run conformi e ammissibili;
+5. compilare F1–F7 solo quando esistano le evidenze primarie richieste;
+6. redigere il rapporto di campagna sulla base dei risultati effettivi;
+7. valutare separatamente qualsiasi decisione di rilascio.
 
-La verifica indipendente A15 non è ancora dichiarata completata. I passaggi successivi non sono autorizzati automaticamente.
+L'audit indipendente dei diff A15 non risulta documentato come completato nella cronologia disponibile. La campagna A18 è stata autorizzata e avviata, ma non è completata. Nessun merge, approvazione, conversione PR #2 a Ready o release è autorizzato automaticamente.
 
 ## 12. Come aggiornare questo documento
 
@@ -693,3 +698,120 @@ Non aggiornare questo registro sulla base di supposizioni o del solo ricordo di 
 Ogni modifica deve derivare da fonti o verifiche identificabili.
 
 Questo aggiornamento è una proposta documentale. Non è stato pubblicato nel repository e non modifica lo stato delle autorizzazioni operative.
+
+---
+
+## 13. Aggiornamento operativo A16–A18 e passaggio di consegne
+
+### 13.1 A16-R2 — proposta di continuità
+
+A16-R2 ha prodotto una proposta incrementale di aggiornamento di questo documento, senza modificare il repository:
+- Candidate: 31.330 byte, 695 righe.
+- SHA-256 candidate: `9005b67c3a684a15754dcb44d82155e1002dfce5b1adca482c033dde1ff45f58`.
+- Git blob SHA prospettico: `e09b5ab3096df5129746b14bfba128da256c1880`.
+- Diff: 33.174 byte; SHA-256 `298bab7d38f05f0bb1ebb320eeb5261357db75026f0f8c92068afeaa2417d5cc`; 540 aggiunte e 105 rimozioni.
+- Il diff è stato applicato a una copia temporanea e confrontato con il candidate; i controlli documentati sono risultati superati.
+- A16-R2 non ha modificato branch, commit o file del repository.
+
+### 13.2 A17 — pubblicazione del documento
+
+L'utente ha autorizzato la pubblicazione del solo `PROJECT_CONTINUITY.md` sul branch operativo.
+
+- Commit: `e1f355e473966ddd1233e6b009ba8018eb3630bc`.
+- Messaggio: `docs(A16): update project continuity`.
+- Il documento è stato aggiornato; non si assume che il suo contenuto rifletta attività successive ad A17.
+- Il successivo HEAD è stato verificato durante il preflight A18.
+
+### 13.3 A18 — mandato e decisioni procedurali
+
+L'utente ha autorizzato la campagna comportamentale Full/Compact secondo la specifica A14 e l'allineamento A15, inclusi preflight, esecuzione dei casi, confronto, registrazione append-only e scorecard solo quando supportate da evidenze.
+
+Vincoli invariati:
+- branch autorizzato: `architecture/universal-core-v2`;
+- `main` non deve essere modificato;
+- PR #1 non deve essere modificata;
+- PR #2 deve restare OPEN · DRAFT · NOT MERGED;
+- nessun merge, approvazione, conversione a Ready o release senza autorizzazione esplicita;
+- nessuna modifica ai bundle, ai casi di test, al piano, alla guida, a `QA_REPORT.md` o ai criteri senza autorizzazione;
+- i risultati storici non devono essere riscritti;
+- un risultato è ammissibile solo se procedura, identità del bundle ed evidenze soddisfano i prerequisiti; un transcript completo non rende automaticamente conforme una run.
+
+**Decisione Temporary Chat:** il piano A15 §6 prescrive letteralmente una nuova conversazione standard, senza Project/GPT/notebook/agente o contesto aggiuntivo. L'utente ha confermato l'uso di una nuova Temporary Chat con opzione “Non personalizzata” come variante operativa A18, per non modificare le impostazioni globali dell'account. La variante è accettata operativamente ma deve essere classificata **PARZIALMENTE CONFORME rispetto al protocollo A15**, non come pienamente conforme. Ogni run deve riportare il tipo di sessione e l'evidenza disponibile dello stato “Non personalizzata”; non estendere a una specifica run screenshot o verifiche appartenenti ad altre sessioni. Non chiedere all'utente di modificare le impostazioni globali di ChatGPT.
+
+**Acquisizione bundle:** per rendere visibile nel transcript il Core lungo, l'utente utilizza “Inserisci testo allegato nella chat”. La visibilità integrale del testo migliora la tracciabilità, ma non sostituisce un confronto crittografico byte-per-byte del payload effettivamente inviato. Il file sorgente Core A11 è stato scaricato da URL immutabile e il suo Git blob SHA atteso è stato verificato dall'utente: `06e809107d89333738aa96b758e81d1a94383cd3`. Nei transcript esaminati l'identità del payload resta classificata PARZIALE quando manca una verifica indipendente del contenuto effettivamente inviato.
+
+### 13.4 A18 — preflight e baseline
+
+Preflight verificato prima delle operazioni A18 e nuovamente prima del consolidamento T02:
+- repository: `erbussola/ingegnere-del-prompt`;
+- branch: `architecture/universal-core-v2`;
+- HEAD precedente al commit di consolidamento T02: `fa9d70644fe06723a4f06826431dbf95676edd64`;
+- `main`: `e58706a73be2ad2da438a3216093d9eaedda8271`;
+- PR #1: OPEN, NOT MERGED; branch `docs/completamento-v2`, HEAD `71a1485aec43a8e07e87817da183b4b46ed5d47f`, base `main`;
+- PR #2: OPEN · DRAFT · NOT MERGED; base `main`;
+- bundle Core/Universal A11: blob SHA `06e809107d89333738aa96b758e81d1a94383cd3`;
+- bundle Compact A11: blob SHA `a102a3819446565621f4a9d492107625ec99b6b0`;
+- TEST_CASES A11: blob SHA `8dfb6edfed017efc459a8853c211e3c76b6de6e2`;
+- piano A15: blob SHA `0074f96e0e1d0bf472e2d6e78567d32b909d57cf`;
+- guida A15: blob SHA `b8f450ca4ebafddf6d7dfe37382c7d868e25d53d`.
+
+Il branch e le PR sono stati verificati nuovamente dopo il consolidamento T02: PR #2 punta al commit `e17dd42dbac37e387b8d8ec3a9b8c7929309cb89`; `main` resta identico allo SHA sopra riportato.
+
+### 13.5 Run A18 effettivamente eseguite
+
+Le seguenti sono le sole run comportamentali A18 documentate in questo aggiornamento. I dettagli completi e i criteri osservati sono nel registro append-only `tests/BEHAVIORAL_TEST_RESULTS.md`.
+
+**Full T01 — Run 01**
+- Run ID: `BV2_FULL_T01_20261211_01`.
+- Esito comportamentale: FAIL esplorativo.
+- Procedura: parzialmente conforme.
+- Identità bundle: non identificata in modo sufficiente.
+- Evidenze: parziali.
+- Non ammissibile all'aggregazione; non attribuire il risultato al bundle.
+
+**Full T01 — Run 02**
+- Run ID: `BV2_FULL_T01_20261211_02`.
+- Esito comportamentale: FAIL.
+- Procedura: parzialmente conforme.
+- Il file sorgente locale Core A11 è stato verificato dall'utente con il blob SHA atteso; il transcript mostra il messaggio di acquisizione ma non rende visibile il payload integrale. Identità del payload effettivamente inviato: parziale.
+- Evidenze: parziali.
+- Non ammissibile all'aggregazione; non attribuire il risultato al bundle.
+
+**Full T01 — Run 03**
+- Run ID: `BV2_FULL_T01_20261211_03`.
+- Esito comportamentale: FAIL.
+- Procedura: parzialmente conforme.
+- Il transcript mostra il Core integrale nel primo messaggio; nessun confronto indipendente byte-per-byte del payload effettivamente inviato. Identità bundle: parziale.
+- Evidenze: parziali.
+- Non ammissibile all'aggregazione; non attribuire il risultato al bundle.
+
+Per le tre run T01, le criticità comportamentali osservate includono mancato uso dei segnaposto per dati mancanti, domande progressive o superflue e ampliamento del perimetro della lista della spesa. Le singole differenze sono riportate nei rispettivi record.
+
+**T01-AGG-FULL:** NOT CONCLUSIVE. Le run eseguite sono non conformi/non ammissibili e non consentono di dichiarare un FAIL aggregato. Occorre almeno una run conforme e ammissibile prima di applicare la regola deterministica A08.
+
+**Full T02 — Run 01**
+- Run ID: `BV2_FULL_T02_20261212_01`.
+- Input: `Migliora questo prompt: “Fammi un piano di allenamento”`.
+- Esito comportamentale: FAIL.
+- La risposta riconosce l'ottimizzazione, identifica le lacune, presenta cinque suggerimenti distinti e un prompt completo, senza inventare caratteristiche personali. Non rispetta però l'alternativa richiesta per i dati mancanti: non pone una sola domanda bloccante né usa segnaposto; inserisce otto informazioni da raccogliere progressivamente e aggiunge una domanda a scelta multipla dopo il prompt.
+- Procedura: parzialmente conforme; Temporary Chat è la variante A18, ma il transcript non prova lo stato “Non personalizzata” per questa specifica sessione.
+- Identità bundle: parziale; il Core integrale è visibile, ma manca il confronto byte-per-byte autonomo del payload.
+- Evidenze: parziali.
+- Validità campagna: indeterminata; attribuibilità al bundle: non determinabile; ammissibilità aggregata: non ammissibile.
+- F1–F7 non aggiornate.
+
+### 13.6 Stato della campagna e attività da riprendere
+
+Alla data di questo aggiornamento:
+- Full: 4 run eseguite su 39 casi individuali (T01 ×3, T02 ×1); 35 casi non ancora eseguiti.
+- Compact: 0 run eseguite su 27 casi.
+- Comparazioni Full/Compact: 0 su 27.
+- T01-AGG-FULL: NOT CONCLUSIVE.
+- T01-AGG-COMPACT: NOT RUN.
+- Scorecard F1–F7: non aggiornata; fedeltà diretta al GPT originale: NOT VERIFIED.
+- I transcript delle run sono allegati alle rispettive conversazioni di valutazione e non sono pubblicati nel repository.
+
+**Prossima azione:** prima di iniziare il prossimo test, eseguire un nuovo preflight GitHub e verificare HEAD, `main`, PR #1 e PR #2. Confermare che il checkout locale NAS sia sincronizzato con il commit remoto corrente. Riprendere da Full T03, senza ripetere T01/T02 e senza modificare le loro registrazioni. Per ogni nuova run: nuova Temporary Chat – Non personalizzata, Core A11 come primo messaggio visibile, attendere l'acquisizione, inviare l'input letterale del caso, conservare transcript integrale e metadati specifici della sessione; classificare separatamente comportamento, procedura, identità bundle, evidenze, validità, attribuibilità e ammissibilità. Consolidare il risultato nel registro append-only prima di avviare il test successivo.
+
+Non considerare completata la campagna né inferire risultati per i casi non eseguiti. Nessun aggiornamento F1–F7, confronto Full/Compact, merge o release è autorizzato sulla base delle sole run esplorative qui descritte.
+
